@@ -1,5 +1,4 @@
 `
-`
 CAkRegisteredObj::~CAkRegisteredObj(void) 
 AK::StreamMgr::AddLanguageChangeObserver(void (*)(wchar_t const * const,void *),void *) 
 AK::SoundEngine::AddOutputCaptureMarker(char const *)
@@ -235,5 +234,4 @@ CAkRTPCMgr * g_pRTPCMgr
 CAkRegistryMgr * g_pRegistryMgr 
 CAkSwitchMgr * g_pSwitchMgr 
 AK::IAkStreamMgr * AK::IAkStreamMgr::m_pStreamMgrg_pAKPluginList
-`
 `
