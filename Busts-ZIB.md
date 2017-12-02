@@ -27,4 +27,5 @@ _Notes:_
 The "File Name" feilfelid be a bit diffdifficultunderstand as it has a varivariablegth, usually it is a good idea to open a ZIB file in HxD and see if you can spot a pattern in the file names.
 
 The "Buffer" feilfield also be a bit annoying as since the "File Name" feilfield be varivariablewill break if you set a static way to write Buffer lenglengths
+
 The "adriangecko_neutral.png" file won't write correctly because the offset in the ZIB is off by 1, so make sure to do a check on the file name before extracting and minus 1 from the current offset.
