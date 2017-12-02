@@ -7,6 +7,7 @@
   * [ZIB Files](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
      * [ZIB File Information](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
        * [Busts ZIB](https://github.com/Arefu/Wolf/wiki/Busts-ZIB)
+       * [cardcropHD400 JPG ZIB]https://github.com/Arefu/Wolf/wiki/cardcropHD400-JPG-ZIB)
   * [BND Files](https://github.com/Arefu/Wolf/wiki/BND-File-Information)
   * [DFYMOO Files](https://github.com/Arefu/Wolf/wiki/DFYMOO-File-Information)
   * [DAT Files](https://github.com/Arefu/Wolf/wiki/DAT-Files-Information)
