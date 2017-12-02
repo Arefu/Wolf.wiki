@@ -1,6 +1,6 @@
-**[Home](https://github.com/Arefu/Wolf/wiki)**
+# **[Home](https://github.com/Arefu/Wolf/wiki)**
 
-**File Type Information**
+## **File Type Information**
 
   * [TOC File](https://github.com/Arefu/Wolf/wiki/TOC-File-Information)
   * [DAT File](https://github.com/Arefu/Wolf/wiki/DAT-File-Information)
@@ -15,7 +15,7 @@
   * [PHYRE Files](https://github.com/Arefu/Wolf/wiki/PHYRE-File-Information)
   * [PSB Files](https://github.com/Arefu/Wolf/wiki/PSB-File-Information)
 
-**Program Information**
+## **Program Information**
   * [Abaki](https://github.com/Arefu/Wolf/wiki/Abaki)
   * [Celtic Gurdian](https://github.com/Arefu/Wolf/wiki/Celtic-Gurdian) 
   * [Cyclone](https://github.com/Arefu/Wolf/wiki/Cyclone) 
