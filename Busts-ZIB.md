@@ -1,4 +1,4 @@
-# busts.zib
+# Busts ZIB
 This ZIB file contains face shots of all the characters that are used during cutscenes of the game, as you can see using the image below as an example:
 
 ![yugimuto_neutral](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/ZIB%20Assets/yugimuto_neutral.png)
