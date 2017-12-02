@@ -1,4 +1,4 @@
-* [Home](https://github.com/Arefu/Wolf/wiki)
+**[Home](https://github.com/Arefu/Wolf/wiki)**
 
 **File Type Information**
 
