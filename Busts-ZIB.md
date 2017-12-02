@@ -1,7 +1,7 @@
 # Busts ZIB
 This ZIB file contains face shots of all the characters that are used during cutscenes of the game, as you can see using the image below as an example:
 
-![yugimuto_neutral](HTTPS://raw.githubusercontent.com/Arefu/Wolf/master/Wiki Assets/ZIB Assets/yugimuto_neutral.png)
+![yugimuto_neutral](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/ZIB%20Assets/yugimuto_neutral.png)
 
 It is obviously a PNG, typically all the ones bundled by the game are 512px Wide, 512px High and a color depth of 24. So if you're wanting to change the bust of a specific character I'd recommend to stay within these margins to avoid any complications.
 
