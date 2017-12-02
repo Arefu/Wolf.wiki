@@ -9,11 +9,11 @@ This ZIB file structure is clean, as the file is only 29835392 Bytes long there 
 
 All fields should add up to 40 for this file.
 
-`Offset - First, 4 Bytes E.G: 00002391`
+`Offset - 4 Bytes E.G: 00002391`
 
-`File Size - Second, 4 Bytes E.G: 00027D1D`
+`File Size - 4 Bytes E.G: 00027D1D`
 
-`File Name - Third, variable E.G: 61647269616E6765636B6F5F6E65757472616C2E706E67`
+`File Name - variable E.G: 61647269616E6765636B6F5F6E65757472616C2E706E67`
 
 `Buffer - Until Next File E.G: Fill With 00.`
 
