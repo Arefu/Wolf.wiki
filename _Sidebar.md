@@ -8,6 +8,8 @@
      * [ZIB File Information](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
        * [Busts](https://github.com/Arefu/Wolf/wiki/Busts)
        * [CardcropHD400](https://github.com/Arefu/Wolf/wiki/cardcropHD40X)
+       * [Decks](https://github.com/Arefu/Wolf/wiki/Decks)
+       * [Packs](https://github.com/Arefu/Wolf/wiki/Packs)
   * [BND Files](https://github.com/Arefu/Wolf/wiki/BND-File-Information)
   * [DFYMOO Files](https://github.com/Arefu/Wolf/wiki/DFYMOO-File-Information)
   * [DAT Files](https://github.com/Arefu/Wolf/wiki/DAT-Files-Information)
