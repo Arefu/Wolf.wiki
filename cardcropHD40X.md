@@ -1,4 +1,4 @@
-# Busts cardcropHD40X
+# CardcropHD40X ZIB
 
 I've joined these two ZIB wiki entries into the same page as they are exactly the same in everyway. Except, the little catch is the ones in HD400 are stock cards and HD401 are DLC cards. Below is an example image, all data is exactly the same.
 
