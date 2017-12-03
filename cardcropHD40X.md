@@ -1,4 +1,6 @@
-This ZIB file contains most of the card images, I say most because the other [cardcropHD401](https://github.com/Arefu/Wolf/wiki/cardcropHD401) file contains all the DLC cards, below is an example:
+# Busts cardcropHD40X
+
+I've joined these two ZIB wiki entries into the same page as they are exactly the same in everyway. Except, the little catch is the ones in HD400 are stock cards and HD401 are DLC cards. Below is an example image, all data is exactly the same.
 
 ![3900](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/ZIB%20Assets/3900.jpg)
 
@@ -6,7 +8,7 @@ These files differ from [Busts](https://github.com/Arefu/Wolf/wiki/Busts) they a
 
 The file structure is one of the easier ones to make repack tools for as the file names are usually 4 numbers followed by .JPG as its extension, sometimes there are 3 numbers, but that is nothing compared with whole character names and emotions as in [Busts](https://github.com/Arefu/Wolf/wiki/Busts).
 
-The fields should add up to 40 for this file.
+The fields should add up to 0x40 for this file.
 
 `Buffer –4 Bytes E.G: Fill With 00.`
 
@@ -18,7 +20,7 @@ The fields should add up to 40 for this file.
 
 `Buffer - Until Next File E.G: Fill With 00.`
 
-`Total - 64.`
+`Total - 64. (0x40`
 
 ***
 
