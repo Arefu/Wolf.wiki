@@ -7,7 +7,7 @@ It is obviously a PNG, typically all the ones bundled by the game are 512px Wide
 
 This ZIB file structure is clean, as the file is only 29835392 Bytes long there isn't much padding between each file, however, since the character names can be variable length this can cause it to be a tad annoying when you want to repack this file but below is typically what all data needs to add up to successfully repack this file. 
 
-All fields should add up to 40 for this file.
+All fields should add up to 0x40 for this file.
 
 `Offset - 4 Bytes E.G: 00002391`
 
@@ -17,7 +17,7 @@ All fields should add up to 40 for this file.
 
 `Buffer - Until Next File E.G: Fill With 00.`
 
-`Total - 40.`
+`Total - 64. (0x40)`
 
 
 ***
