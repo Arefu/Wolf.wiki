@@ -1,5 +1,8 @@
 # **[Home](https://github.com/Arefu/Wolf/wiki)**
 
+##### **[How Do I Use These Tools?](https://github.com/Arefu/Wolf/wiki/How-To)**
+   
+
 ## **File Type Information**
 
   * [TOC File](https://github.com/Arefu/Wolf/wiki/TOC-File-Information)
@@ -17,14 +20,3 @@
   * [TTF / OTF Files](https://github.com/Arefu/Wolf/wiki/Font-File-Information)
   * [PHYRE Files](https://github.com/Arefu/Wolf/wiki/PHYRE-File-Information)
   * [PSB Files](https://github.com/Arefu/Wolf/wiki/PSB-File-Information)
-
-## **Program Information**
-  * [Abaki](https://github.com/Arefu/Wolf/wiki/Abaki)
-  * [Celtic Gurdian](https://github.com/Arefu/Wolf/wiki/Celtic-Gurdian) 
-  * [Cyclone](https://github.com/Arefu/Wolf/wiki/Cyclone) 
-  * [Embargo](https://github.com/Arefu/Wolf/wiki/Embargo) 
-  * [Lithe](https://github.com/Arefu/Wolf/wiki/Lithe)
-  * [Onomatopaira](https://github.com/Arefu/Wolf/wiki/Onomatopaira)  
-  * [Relinquished](https://github.com/Arefu/Wolf/wiki/Relinquished)  
-  * [Vortex](https://github.com/Arefu/Wolf/wiki/Vortex)  
-  * [Wolf](https://github.com/Arefu/Wolf/wiki/Wolf)
