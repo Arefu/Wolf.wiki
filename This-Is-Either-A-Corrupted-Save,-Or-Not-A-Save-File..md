@@ -1,4 +1,3 @@
-# This Is Either A Corrupted Save, Or Not A Save File.
 So you've broken your save and you're worried you've lost all your data? Well, don't worry! Read below to find out how to fix it.
 
 ***
