@@ -1,6 +1,6 @@
 # Packs ZIB
 
-This file is similar to the [https://github.com/Arefu/Wolf/wiki/Decks](Decks) file except it seems to contain all card information relating to the battle pack options, there are only a limited amount of battle packs you can unlock from the campaign.
+This file is similar to the [Decks](https://github.com/Arefu/Wolf/wiki/Decks) file except it seems to contain all card information relating to the battle pack options, there are only a limited amount of battle packs you can unlock from the campaign.
 
 [Here](https://github.com/Arefu/Wolf/blob/master/Wiki%20Assets/ZIB%20Assets/packdata_1_1.bin)
 
