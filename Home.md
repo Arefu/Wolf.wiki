@@ -5,16 +5,8 @@ Hello and welcome to the [Wolf Project](https://github.com/Arefu/Wolf "Project H
 ## Table of Contents
 
 * File Type Information
-  * [TOC File](https://github.com/Arefu/Wolf/wiki/TOC-File-Information)
-  * [DAT File](https://github.com/Arefu/Wolf/wiki/DAT-File-Information)
   * [ZIB Files](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
-  * [BND Files](https://github.com/Arefu/Wolf/wiki/BND-File-Information)
-  * [DFYMOO Files](https://github.com/Arefu/Wolf/wiki/DFYMOO-File-Information)
-  * [DAT Files](https://github.com/Arefu/Wolf/wiki/DAT-Files-Information)
-  * [BIN Files](https://github.com/Arefu/Wolf/wiki/BIN-File-Information)
   * [TTF / OTF Files](https://github.com/Arefu/Wolf/wiki/Font-File-Information)
-  * [PHYRE Files](https://github.com/Arefu/Wolf/wiki/PHYRE-File-Information)
-  * [PSB Files](https://github.com/Arefu/Wolf/wiki/PSB-File-Information)
 
 ## Future Plans
 
