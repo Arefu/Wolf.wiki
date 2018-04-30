@@ -13,4 +13,4 @@ So you've broken your save and you're worried you've lost all your data? Well, d
 4. Click File -> Save, then close the program and launch Yu-Gi-Oh again.
 
 
-Assuming the save file isn't to broken this should let you use your save again, like I have said if your save really was broken some things will no longer be unlocked as the game might not be able to do all the stuff it needs to do in order to load it. Just use Elroy to re-unlock it and click File -> Save again.
+Assuming the save file isn't to broken this should let you use your save again, like I have said if your save really was broken some things will no longer be unlocked as the game might not be able to do all the stuff it needs to do in order to load it. Just use Elroy to re-unlock it and click File -> Save again. However, failing this if it does indeed look bleak feel free to chuck the file into the [Discord](https://discord.gg/a4Ync3M) and me or someone else might try take a crack at fixing it for you manually.
