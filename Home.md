@@ -22,8 +22,10 @@ I would like to thank the following people in no order of importance or the like
 * [Quick BMS](http://aluigi.altervista.org/bms/other_ocean_interactive.bms) for the BMS script that gave me the hint as to how to extract the game files.
 * [Linker Mod](https://github.com/Nukem9/LinkerMod) There are a few people who aren't included as contributors to this project, but I would like to thank everyone in the Discord for it.
 * [Other Ocean](https://twitter.com/Other_Ocean/)  For making the game, without this project would be a little awkward...
+* [Jeronimo](https://steamcommunity.com/id/jeronimous/) For the tutorials for the Wiki and helping me mess around with other stuff.
 * [thomasneff](https://github.com/thomasneff) For [YGOLOTDPatchDraft](https://github.com/thomasneff/YGOLOTDPatchDraft/)
 * [pixeltris](https://github.com/pixeltris) for [Lotd](https://github.com/pixeltris/Lotd)
 * MoonlitDeath on the [Discord](http://bit.ly/2i2dg7P) and helping me mess around
+* Everyone else I've annoyed with noob questions and everything else.
 
 
