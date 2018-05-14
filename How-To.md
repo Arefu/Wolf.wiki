@@ -19,7 +19,7 @@
 ## **Table of Contents**
 
 - [Downloading the tools from Gitbub](#downloading-the-tools-from-github)
-- [Onomatopaira](https://github.com/Arefu/Wolf/tree/master/Onomatopaira)
+- [Onomatopaira](#Onomatopaira)
 - [Relinquished](https://github.com/Arefu/Wolf/tree/master/Relinquished)
 - [Lithe](https://github.com/Arefu/Wolf/tree/master/Lithe)
 - [Abaki](https://github.com/Arefu/Wolf/tree/master/Abaki)
