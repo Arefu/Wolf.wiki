@@ -20,16 +20,16 @@
 
 - [Downloading the tools from Gitbub](#downloading-the-tools-from-github)
 - [Onomatopaira](#onomatopaira)
-- [Relinquished](https://github.com/Arefu/Wolf/tree/master/Relinquished)
-- [Lithe](https://github.com/Arefu/Wolf/tree/master/Lithe)
-- [Abaki](https://github.com/Arefu/Wolf/tree/master/Abaki)
-- [Cyclone](https://github.com/Arefu/Wolf/tree/master/Cyclone)
-- [Vortex](https://github.com/Arefu/Wolf/tree/master/Vortex)
-- [Elroy](https://github.com/Arefu/Wolf/tree/master/Elroy)
-- [Launch_Ldr](https://github.com/Arefu/Wolf/tree/master/Launch_Ldr)
-- [Embargo](https://github.com/Arefu/Wolf/tree/master/Embargo)
-- [Previewer](https://github.com/Arefu/Wolf/tree/master/Previewer)
-- [Wolf](https://github.com/Arefu/Wolf/tree/master/Wolf)
+- [Relinquished](#relinquished)
+- [Lithe](#lithe)
+- [Abaki](#abaki)
+- [Cyclone](#cyclone)
+- [Vortex](#vortex)
+- [Elroy](#elroy)
+- [Launch_Ldr](#launch_ldr)
+- [Embargo](#embargo)
+- [Previewer](#previewer)
+- [Wolf](#wolf)
 
 
 
