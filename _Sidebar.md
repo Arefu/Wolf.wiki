@@ -19,3 +19,4 @@
 ## Miscellaneous
   * [Broken Save?](https://github.com/Arefu/Wolf/wiki/This-Is-Either-A-Corrupted-Save,-Or-Not-A-Save-File.)
   * [YGO_DATA Structure Breach](https://github.com/Arefu/Wolf/wiki/YGO_DATA-Structure-Breach)
+  * [Programmers Reference](https://github.com/Arefu/Wolf/wiki/Yu-Gi-Oh-File-Handling-Library)
