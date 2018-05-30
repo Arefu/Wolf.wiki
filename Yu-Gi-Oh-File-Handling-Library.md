@@ -1,3 +1,1 @@
-# Yu-Gi-Oh File Handling Library
-
 This side project has a simple goal in mind to centralize the grunt work required for future programs to spring up and handle the file types. Documentation exists inside the library already as you can just a function and intellisense will tell you what I've written about it, if you have any questions please join the [Discord](https://discordapp.com/invite/a4Ync3M).
