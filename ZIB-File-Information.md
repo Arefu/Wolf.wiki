@@ -9,3 +9,6 @@ These are the files and sizes that the game uses to store certain information.
 * [packs.zib](https://github.com/Arefu/Wolf/wiki/Packs) (19232 Bytes)
 
 If you want to find out more information on these files click the link above to be taken to their own Wiki page.
+
+
+If you're like to work with these files [Yu-Gi-Oh](https://github.com/Arefu/Wolf/tree/master/Yu-Gi-Oh) offers functionality to do so. 
