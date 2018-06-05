@@ -372,6 +372,12 @@ It can import, export and overwrite your Decks, modify your Campaign progress an
 
 Used to load plugins/*DLL* files to modify game behavior.
 
+The Wolf-tools comes with a few plugins, currently. These are:
+- **_FreeStore.dll_**
+It makes you not lose any Duel Points when purchasing at the Card Shop.
+
+- **_NoCrash.dll_**
+A Plugin that aims to stop the game crashing.
 
 
 ## How to use:
@@ -381,12 +387,15 @@ Used to load plugins/*DLL* files to modify game behavior.
 
 2. Run **_Launch_Ldr.exe_** and wait for the game to launch.
 
+3. The program's window will open and your game will be launched automatically.
+![35.png](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/Tutorials/35.png)
+
+4. You can check the program's window to see if the DLL files were injected successfully.
+![36.png](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/Tutorials/36.png)
 
 
-The Wolf-tools download currently provides an example plugin, called *FreeStore.dll* (It makes you not lose any Duel Points when purchasing at the Card Shop).
-
-
-
+5. This is the *NoCrash.dll* plugin. Click **Ok** to continue with the game's launch.
+![37.png](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/Tutorials/37.png)
 
 
 
