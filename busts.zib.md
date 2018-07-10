@@ -15,7 +15,7 @@ struct Busts_ZIB
 {
     int StartOffset;
     int FileSize;
-    char[56] FileName;
+    char[] FileName;
 }
 ```
 When dealing with this file, keep in mind that ``sizeof(Busts_ZIB)`` should return 64 (0x40), there is no marker that indicates how many files there are in the archive, so it might be best to scan until you see the following decimal numbers: ``137 80 78 71 13 10 26 10``, I say this because those bytes are the magic numbers for the [PNG File Format](http://www.libpng.org/pub/png/spec/1.2/PNG-Structure.html). 
