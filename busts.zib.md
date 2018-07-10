@@ -22,7 +22,7 @@ When dealing with this file, keep in mind that ``sizeof(Busts_ZIB)`` should retu
 
 ***
 
-# _Notes:_
+# Notes:
 
 ### FileName Field Catch 22
 The "FileName" field can be a bit difficult to manage, it should only contain the FileName and no random bytes at the end of it. This means you should terminte the ``char`` once the file name finishes to avoid issues when repacking as the game looks for filenames exactly.
