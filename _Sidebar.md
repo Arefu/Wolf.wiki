@@ -7,10 +7,10 @@
 
   * [ZIB Files](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
      * [ZIB File Information](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
-       * [Busts](https://github.com/Arefu/Wolf/wiki/Busts)
-       * [CardcropHD400](https://github.com/Arefu/Wolf/wiki/cardcropHD40X)
-       * [Decks](https://github.com/Arefu/Wolf/wiki/Decks)
-       * [Packs](https://github.com/Arefu/Wolf/wiki/Packs)
+       * [busts.zib](https://github.com/Arefu/Wolf/wiki/Busts)
+       * [cardcropHD400.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD40X) | [cardcropHD401.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD40X) 
+       * [decks.zib](https://github.com/Arefu/Wolf/wiki/Decks) 
+       * [packs.zib](https://github.com/Arefu/Wolf/wiki/Packs)
   * [TTF / OTF Files](https://github.com/Arefu/Wolf/wiki/Font-File-Information)
 
 ## Program Specific
