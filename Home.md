@@ -6,8 +6,8 @@ Hello and welcome to the [Wolf Project](https://github.com/Arefu/Wolf "Project H
 
 * File Type Information
   * [ZIB Files](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
-       * [busts.zib](https://github.com/Arefu/Wolf/wiki/Busts)
-       * [cardcropHD400.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD40X) | [cardcropHD401.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD40X) 
+       * [busts.zib](https://github.com/Arefu/Wolf/wiki/busts.zib)
+       * [cardcropHD400.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD400.jpg.zib-%7C-cardcropHD401.jpg.zib) | [cardcropHD401.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD400.jpg.zib-%7C-cardcropHD401.jpg.zib) 
        * [decks.zib](https://github.com/Arefu/Wolf/wiki/Decks) 
        * [packs.zib](https://github.com/Arefu/Wolf/wiki/Packs)
   * [TTF / OTF Files](https://github.com/Arefu/Wolf/wiki/Font-File-Information)
