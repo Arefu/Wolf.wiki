@@ -18,7 +18,7 @@
 
 ## **Table of Contents**
 
-- [Downloading the tools from Gitbub](#downloading-the-tools-from-github)
+- [Downloading the tools from Github](#downloading-the-tools-from-github)
 - [Onomatopaira](#onomatopaira)
 - [Relinquished](#relinquished)
 - [Lithe](#lithe)
