@@ -30,6 +30,7 @@
 - [Embargo](#embargo)
 - [Previewer](#previewer)
 - [Wolf](#wolf)
+- [Blue Eyes White Dragon](#Blue-Eyes-White-Dragon)
 
 
 
@@ -95,6 +96,7 @@ Inside this folder are the executable files for using the modding tools.
 - [Embargo.exe](https://github.com/Arefu/Wolf/tree/master/Embargo)
 - [Previewer.exe](https://github.com/Arefu/Wolf/tree/master/Previewer)
 - [Wolf.exe](https://github.com/Arefu/Wolf/tree/master/Wolf)
+- [Blue Eyes White Dragon.exe](https://github.com/Arefu/Wolf/blob/master/bin/Debug/Blue%20Eyes%20White%20Dragon.exe)
 
 ![6.png](https://raw.githubusercontent.com/Arefu/Wolf/master/Wiki%20Assets/Tutorials/6.png)
 
@@ -443,3 +445,97 @@ Card editor and viewer.
 
 This will let you interact with all the other programs through a Graphical User Interface (GUI).
 Work in Progress. This tutorial will not likely update as the program matures as it's interface is striving to be as simple as possible.
+
+
+
+
+# *[Blue Eyes White Dragon](https://github.com/Arefu/Wolf/tree/master/Blue%20Eyes%20White%20Dragon)*
+
+A tool to easily customize all card artwork from the game.
+
+## How to use:
+
+1. Press the green "Clone or download" button on this
+   [repository](https://github.com/shadowfox87/YGOTCGOCGPics323x323) 
+   and unzip in to a local folder.
+
+
+   ![38 - Clone or download.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F38%20-%20Clone%20or%20download.png)
+
+2. Download the [cards.cdb](https://github.com/shadowfox87/ygopro2/blob/master/cdb/cards.cdb) from the ygopro2 project and save it to another local folder.
+
+    ![39 - Download file.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F39%20-%20Download%20file.png) 
+
+3. Extract the card images from the game with [Relinquished](#relinquished)
+
+4. Run **_Blue Eyes White Dragon.exe_**
+
+5. Select the location of your Yu-Gi-Oh! Legacy of the Duelist folder when prompted.
+
+6. Browse for the 2 folders from step 1 and 2
+
+    ![40 - Browse for the dowloaded files.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F40%20-%20Browse%20for%20the%20dowloaded%20files.png)
+
+7. Press Auto Match All and let it sit for a while. It will now match every card from the game with 
+   its counterpart from the ygopro2 image repository you just downloaded.
+
+   ![41 - Auto match all.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F41%20-%20Auto%20match%20all.png)
+      
+   It does this based on the name of the card and looks it up in the card database you also downloaded.
+      
+   The Output window should tell you the current progress of the process.
+      
+   ![42 - Matching progress.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F42%20-%20Matching%20progress.png)
+8. When it is done doing its thing you should end up with something looking like this:
+   
+   ![43 - Matching done.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F43%20-%20Matching%20done.png)
+
+9. You can now scroll through all of the artwork effortlessly and see what the auto match have chosen as the image. If you do not agree with the specific match:
+
+   ![44 - Wrong match example.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F44%20-%20Wrong%20match%20example.png)
+
+   You can press the "Open Art Picker" button for the row
+
+   ![45 - Artwork picker example.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F45%20-%20Artwork%20picker%20example.png)
+   
+   Then search for a card in the card database and press "OK" when you are satisfied.
+
+   Alternatively you can browse for an image on your local PC with the "Browse for Image" button.
+
+10. You can sort the columns after Height, Width, File Name, Card Name and Alternatives Found.
+    The Alternatives column marks if other images are available for the specific card in the database.
+
+    ![46 - Alternatives found.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F46%20-%20Alternatives%20found.png)
+
+    The art picker will then include the found alternatives
+
+    ![47 - Alternatives in art picker.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F47%20-%20Alternatives%20in%20art%20picker.png)
+
+11. You can save your work to a file and load it again at another time by pressing the "Save Match" and "Load Match" buttons respectively
+
+    ![48 - Save and load.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F48%20-%20Save%20and%20load.png)
+
+12. When you are done just press the "Convert All" button and the tool will convert all the images to the correct jpg format to be used in the game. As of writing the tool supports png and jpg.
+    
+    ![49 - Convert all.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F49%20-%20Convert%20all.png)
+
+    It will take a while so grab a cup of coffee while it converts.
+
+    When it is done the folders will be placed in the \Resources\Output\ Directory.
+
+    You need to copy the "Index.zib" file from the original folder you unpacked with [Relinquished](#relinquished) to the new folder before you can put your new images in to the game.
+
+    \cardcropHD400.jpg.zib Unpacked\Index.zib -> \Resources\Output\cardcropHD400.jpg.zib Unpacked\
+    \cardcropHD401.jpg.zib Unpacked\Index.zib -> \Resources\Output\cardcropHD401.jpg.zib Unpacked\
+
+13. Use [Cyclone](#cyclone) to repack the 2 folders in to 2 zib files.
+    
+14. Copy the 2 zib files in to your extracted YGO_DATA folder
+    
+15. Use [Vortex](#vortex) to repack the YGO_DATA folder in to YGO_DATA.dat and YGO_DATA.toc
+    
+16. Copy those 2 files in your your game diretory and enjoy your new artwork.
+
+NB: As the artwork for the pendulum card uses a different size than the rest of the artwork there is no central place to download these images. If you have your own collection for these you can place them in \Resources\Pendulums\ and the tool will give you the option to include them in the matching process. The names of the files must match their game file equivalent to work. 
+
+   ![50 - Pendulum option.png](https%3A%2F%2Fgithub.com%2FArefu%2FWolf%2Fblob%2Fmaster%2FWiki%2520Assets%2FTutorials%2F50%20-%20Pendulum%20option.png)
