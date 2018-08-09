@@ -22,6 +22,7 @@ I would like to thank the following people in no order of importance or the like
 * [Jeronimo](https://steamcommunity.com/id/jeronimous/) For the tutorials that are found here on the Wiki and helping me mess around with other stuff.
 * [thomasneff](https://github.com/thomasneff) For using my programs to make [YGOLOTDPatchDraft](https://github.com/thomasneff/YGOLOTDPatchDraft/).
 * [pixeltris](https://github.com/pixeltris) for working on his amazing tool [Lotd](https://github.com/pixeltris/Lotd) and helping me with a few roadblocks I encounted.
+* [Ceisuz](https://github.com/Ceisuz) for making his [Blue Eyes White Dragon](#blue-eyes-white-dragon) tool and related tutorial
 * MoonlitDeath on the [YGO LOTD](https://www.reddit.com/r/YGOLegacyOfTheDuelist/) Subreddit.
 * The [Discord](http://bit.ly/2i2dg7P) for helping me mess around.
 * [What The Commit!](http://whatthecommit.com/) for my amazing commit messages.
