@@ -1,5 +1,8 @@
 **A big special thanks to [Jeronimous](https://steamcommunity.com/id/jeronimous/) for these wonderful tutorials. Without him they probably would've never been written.**
 
+**Also, a special thanks to [Ceisuz](https://github.com/Ceisuz
+) for making his [Blue Eyes White Dragon](#blue-eyes-white-dragon) tool and related tutorial**
+
 
 # **Tutorial:** Descriptions And How To Use The Tools
 
