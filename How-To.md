@@ -30,7 +30,7 @@
 - [Embargo](#embargo)
 - [Previewer](#previewer)
 - [Wolf](#wolf)
-- [Blue Eyes White Dragon](#Blue-Eyes-White-Dragon)
+- [Blue Eyes White Dragon](#blue-eyes-white-dragon)
 
 
 
@@ -449,7 +449,7 @@ Work in Progress. This tutorial will not likely update as the program matures as
 
 
 
-# *[Blue Eyes White Dragon](https://github.com/Arefu/Wolf/tree/master/Blue%20Eyes%20White%20Dragon)*
+# *[Blue-Eyes-White-Dragon](https://github.com/Arefu/Wolf/tree/master/Blue%20Eyes%20White%20Dragon)*
 
 A tool to easily customize all card artwork from the game.
 
