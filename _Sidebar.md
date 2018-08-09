@@ -7,7 +7,7 @@
 
   * [ZIB Files](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
      * [ZIB File Information](https://github.com/Arefu/Wolf/wiki/ZIB-File-Information)
-       * [busts.zib](https://github.com/Arefu/Wolf/wiki/Busts)
+       * [busts.zib](https://github.com/Arefu/Wolf/wiki/busts.zib)
        * [cardcropHD400.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD400.jpg.zib-%7C-cardcropHD401.jpg.zib)
        * [cardcropHD401.jpg.zib](https://github.com/Arefu/Wolf/wiki/cardcropHD400.jpg.zib-%7C-cardcropHD401.jpg.zib) 
        * [decks.zib](https://github.com/Arefu/Wolf/wiki/Decks) 
